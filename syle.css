@@ -1,0 +1,206 @@
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(180, 180, 180);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Vazirmatn", sans-serif;
+}
+
+.div-body{
+    background-color: white;
+    display: flex;
+    flex-direction: row-reverse;
+    width: 800px;
+    height: 550px;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+.section a{
+    margin-top: 10px;
+    font-size: small;
+    color: rgba(128, 128, 128, 0.712);
+    text-decoration: none;
+}
+
+.product-name{
+    margin-top: 5px;
+}
+
+.score{
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 2px;
+}
+
+.text{
+    color: rgba(128, 128, 128, 0.712);
+    font-size: small;
+}
+
+.price{
+    background-color: rgba(155, 255, 155, 0.87);
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-left: 30px;
+    padding: 5px 15px;
+}
+
+.text-1{
+    text-decoration:line-through;
+    color: rgb(80, 80, 80);
+    padding-bottom: 10px;
+    font-size: medium;
+}
+
+.text-2{
+    color: rgb(0, 80, 0);
+    font-size: x-large;
+}
+
+.description{
+    margin: 10px 5px;
+    padding-bottom: 15px;
+    font-weight: 600;
+    font-size: 13px;
+    line-height: 23px;
+    color: rgb(53, 53, 53);
+    border-bottom: 1px solid rgba(105, 105, 105, 0.295);
+}
+
+.text-4{
+    font-size: 17px;
+}
+
+.colors{
+    display: flex;
+    flex-direction: row;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.color-1{
+    background-color: black;
+    border: 2px solid rgb(182, 182, 182);
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+}
+
+.color-2{
+    background-color: rgb(145, 69, 69);
+    border: 2px solid rgb(182, 182, 182);
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.color-3{
+    background-color: white(145, 69, 69);
+    border: 2px solid rgb(182, 182, 182);
+    border-radius: 100%;
+    width: 30px;
+    height: 30px;
+    margin-right: 5px;
+}
+
+.color:hover{
+    cursor: pointer;
+}
+
+.div-features{
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.features li{
+    font-size: 12px;
+    margin-bottom: 1px;
+    color: rgb(68, 68, 68);
+}
+.btn-1{
+    margin-top: 8px;
+    margin-right: 5px;
+    background-color: blueviolet;
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    width: 350px;
+    height: 40px;
+}
+
+.btn-1:hover{
+    background-color: rgb(132, 0, 255);
+    cursor: pointer;
+}
+
+.btn-2{
+    margin-right: 5px;
+    margin-top: 8px;
+    background-color: rgb(206, 206, 206);
+    color: red;
+    border: 0;
+    border-radius: 10px;
+    height: 40px;
+    width: 48px;
+}
+
+.btn-2:hover{
+    background-color: rgb(172, 172, 172);
+    cursor: pointer;
+}
+
+.div-footer{
+    border-top: 1px solid rgb(189, 189, 189);
+    display: flex;
+    flex-direction: rpw;
+    margin-top: 10px;
+}
+
+.footer-text{
+    font-size: x-small;
+    margin-right: 20px;
+    margin-top: 2px;
+    color: rgb(97, 96, 96);
+}
+.footer-text:hover{
+    cursor: pointer;
+}
+
+.img-top{
+    border: 1px solid rgba(105, 105, 105, 0.63);
+    border-radius: 10px;
+    margin-left: 30px;
+    margin-bottom: 10px;
+}
+
+.img-1{
+    width: 300px;
+}
+
+.img-down{
+    display: flex;
+    justify-content: start;
+}
+
+.img{
+    width: 70px;
+    border: 1px solid rgba(105, 105, 105, 0.63);
+    border-radius: 10px;
+    margin-right: 5px;
+}
+
+.img:hover{
+    width: 135px;
+    cursor: pointer;
+}
